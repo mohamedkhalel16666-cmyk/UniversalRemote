@@ -93,8 +93,14 @@ class LocalNetworkDiscoveryManager(private val context: Context) {
         }
 
         val seenIps = HashSet<String>()
-        val mSearchQuery = buildString {
-            append("M-SEARCH * HTTP/1.1
+val mSearchQuery = buildString {
+         append("M-SEARCH * HTTP/1.1\r\n")
+         append("HOST: 239.255.255.250:1900\r\n")
+         append("MAN: \"ssdp:discover\"\r\n")
+         append("MX: 2\r\n")
+         append("ST: ssdp:all\r\n\r\n")
+     }.toByteArray(Charsets.UTF_8)
+        append("M-SEARCH * HTTP/1.1
 ")
             append("HOST: 239.255.255.250:1900
 ")
