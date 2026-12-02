@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "codepackVersion": "1.0.0",
+  "releasedAtIso": "2026-12-02T00:00:00Z",
+  "packs": [
+    {
+      "packId": "core_verified_global_v1",
+      "url": "https://example.com/universal-remote/codepacks/core_verified_codepack_v1.json",
+      "sha256": "7a15989b086f56c11369d51fbf60d0f2aaddf43a076e6f2dee815d2d60e51a18",
+      "brandCount": 26,
+      "profileCount": 10
+    }
+  ]
+}

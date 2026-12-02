@@ -1,0 +1,1773 @@
+{
+  "schemaVersion": 1,
+  "packId": "core_verified_global_v1",
+  "version": "1.0.0",
+  "updatedAtIso": "2026-12-02T00:00:00Z",
+  "brands": [
+    {
+      "brandId": "samsung",
+      "nameEn": "Samsung",
+      "nameAr": "سامسونج",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR",
+        "ANDROID_TV"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "lg",
+      "nameEn": "LG",
+      "nameAr": "إل جي",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "sony",
+      "nameEn": "Sony",
+      "nameAr": "سوني",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR",
+        "ANDROID_TV"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "toshiba",
+      "nameEn": "Toshiba",
+      "nameAr": "توشيبا",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "sharp",
+      "nameEn": "Sharp",
+      "nameAr": "شارب",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "panasonic",
+      "nameEn": "Panasonic",
+      "nameAr": "باناسونيك",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "philips",
+      "nameEn": "Philips",
+      "nameAr": "فيليبس",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR",
+        "ANDROID_TV"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "hisense",
+      "nameEn": "Hisense",
+      "nameAr": "هايسنس",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR",
+        "ANDROID_TV"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "tcl",
+      "nameEn": "TCL",
+      "nameAr": "تي سي إل",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR",
+        "ANDROID_TV"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "xiaomi",
+      "nameEn": "Xiaomi",
+      "nameAr": "شاومي",
+      "categories": [
+        "TV",
+        "ANDROID_TV",
+        "IPTV_BOX"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "haier",
+      "nameEn": "Haier",
+      "nameAr": "هاير",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "hitachi",
+      "nameEn": "Hitachi",
+      "nameAr": "هيتاشي",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "jvc",
+      "nameEn": "JVC",
+      "nameAr": "جي في سي",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "vizio",
+      "nameEn": "Vizio",
+      "nameAr": "فيزيو",
+      "categories": [
+        "TV",
+        "DISPLAY_MONITOR"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "humax",
+      "nameEn": "Humax",
+      "nameAr": "هيوماكس",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA_GLOBAL"
+    },
+    {
+      "brandId": "strong",
+      "nameEn": "Strong",
+      "nameAr": "سترونج",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA_GLOBAL"
+    },
+    {
+      "brandId": "starsat",
+      "nameEn": "Starsat",
+      "nameAr": "ستارسات",
+      "categories": [
+        "SATELLITE_RECEIVER",
+        "IPTV_BOX"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "geant",
+      "nameEn": "Geant",
+      "nameAr": "جيون",
+      "categories": [
+        "SATELLITE_RECEIVER",
+        "IPTV_BOX"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "tiger",
+      "nameEn": "Tiger",
+      "nameAr": "تايجر",
+      "categories": [
+        "SATELLITE_RECEIVER",
+        "IPTV_BOX"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "echolink",
+      "nameEn": "Echolink",
+      "nameAr": "إيكولينك",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "dreambox",
+      "nameEn": "Dreambox",
+      "nameAr": "دريم بوكس",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "vuplus",
+      "nameEn": "Vu+",
+      "nameAr": "فيو بلس",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "GLOBAL"
+    },
+    {
+      "brandId": "qmax",
+      "nameEn": "Qmax",
+      "nameAr": "كيوماكس",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "truman",
+      "nameEn": "Truman",
+      "nameAr": "ترومان",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "senator",
+      "nameEn": "Senator",
+      "nameAr": "سيناتور",
+      "categories": [
+        "SATELLITE_RECEIVER",
+        "IPTV_BOX"
+      ],
+      "regionTag": "MENA"
+    },
+    {
+      "brandId": "mediastar",
+      "nameEn": "MediaStar",
+      "nameAr": "ميدياستار",
+      "categories": [
+        "SATELLITE_RECEIVER"
+      ],
+      "regionTag": "MENA"
+    }
+  ],
+  "profiles": [
+    {
+      "profileId": "samsung_tv_ir_std",
+      "brandId": "samsung",
+      "deviceCategory": "TV",
+      "modelNumber": "Samsung Universal TV (LED/QLED/OLED/LCD/Plasma)",
+      "transportType": "IR",
+      "protocol": "SAMSUNG32",
+      "carrierFrequencyHz": 38000,
+      "source": "Standard Samsung32 Address 0x0707 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "UN-Series",
+        "UA-Series",
+        "UE-Series",
+        "TU-Series",
+        "AU-Series",
+        "CU-Series",
+        "Q60-Q90",
+        "S90-S95"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x0707",
+          "commandHex": "0x02"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x0707",
+          "commandHex": "0x01"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x0707",
+          "commandHex": "0x07"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x0707",
+          "commandHex": "0x0B"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x0707",
+          "commandHex": "0x0F"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x0707",
+          "commandHex": "0x12"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x0707",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x0707",
+          "commandHex": "0x11"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x0707",
+          "commandHex": "0x04"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x0707",
+          "commandHex": "0x05"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x0707",
+          "commandHex": "0x06"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x0707",
+          "commandHex": "0x08"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x0707",
+          "commandHex": "0x09"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x0707",
+          "commandHex": "0x0A"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x0707",
+          "commandHex": "0x0C"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x0707",
+          "commandHex": "0x0D"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x0707",
+          "commandHex": "0x0E"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x0707",
+          "commandHex": "0x60"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x0707",
+          "commandHex": "0x61"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x0707",
+          "commandHex": "0x65"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x0707",
+          "commandHex": "0x62"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x0707",
+          "commandHex": "0x68"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x0707",
+          "commandHex": "0x1A"
+        },
+        {
+          "remoteKey": "HOME",
+          "addressHex": "0x0707",
+          "commandHex": "0x79"
+        },
+        {
+          "remoteKey": "BACK",
+          "addressHex": "0x0707",
+          "commandHex": "0x58"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x0707",
+          "commandHex": "0x2D"
+        },
+        {
+          "remoteKey": "PLAY",
+          "addressHex": "0x0707",
+          "commandHex": "0x47"
+        },
+        {
+          "remoteKey": "PAUSE",
+          "addressHex": "0x0707",
+          "commandHex": "0x4A"
+        },
+        {
+          "remoteKey": "STOP",
+          "addressHex": "0x0707",
+          "commandHex": "0x46"
+        },
+        {
+          "remoteKey": "REWIND",
+          "addressHex": "0x0707",
+          "commandHex": "0x45"
+        },
+        {
+          "remoteKey": "FAST_FORWARD",
+          "addressHex": "0x0707",
+          "commandHex": "0x48"
+        },
+        {
+          "remoteKey": "INFO",
+          "addressHex": "0x0707",
+          "commandHex": "0x1F"
+        },
+        {
+          "remoteKey": "RED",
+          "addressHex": "0x0707",
+          "commandHex": "0x6C"
+        },
+        {
+          "remoteKey": "GREEN",
+          "addressHex": "0x0707",
+          "commandHex": "0x14"
+        },
+        {
+          "remoteKey": "YELLOW",
+          "addressHex": "0x0707",
+          "commandHex": "0x15"
+        },
+        {
+          "remoteKey": "BLUE",
+          "addressHex": "0x0707",
+          "commandHex": "0x16"
+        }
+      ]
+    },
+    {
+      "profileId": "lg_tv_ir_std",
+      "brandId": "lg",
+      "deviceCategory": "TV",
+      "modelNumber": "LG Universal TV (LED/OLED/NanoCell/webOS/LCD)",
+      "transportType": "IR",
+      "protocol": "NEC",
+      "carrierFrequencyHz": 38000,
+      "source": "Standard LG NEC Address 0x04 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "LM-Series",
+        "UJ-Series",
+        "UK-Series",
+        "UM-Series",
+        "UN-Series",
+        "UP-Series",
+        "UQ-Series",
+        "OLED C/B/G Series"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x04",
+          "commandHex": "0x08"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x04",
+          "commandHex": "0x0B"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x04",
+          "commandHex": "0x02"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x04",
+          "commandHex": "0x03"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x04",
+          "commandHex": "0x09"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x04",
+          "commandHex": "0x00"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x04",
+          "commandHex": "0x01"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x04",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x04",
+          "commandHex": "0x11"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x04",
+          "commandHex": "0x12"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x04",
+          "commandHex": "0x13"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x04",
+          "commandHex": "0x14"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x04",
+          "commandHex": "0x15"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x04",
+          "commandHex": "0x16"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x04",
+          "commandHex": "0x17"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x04",
+          "commandHex": "0x18"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x04",
+          "commandHex": "0x19"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x04",
+          "commandHex": "0x40"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x04",
+          "commandHex": "0x41"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x04",
+          "commandHex": "0x07"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x04",
+          "commandHex": "0x06"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x04",
+          "commandHex": "0x44"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x04",
+          "commandHex": "0x43"
+        },
+        {
+          "remoteKey": "HOME",
+          "addressHex": "0x04",
+          "commandHex": "0x7C"
+        },
+        {
+          "remoteKey": "BACK",
+          "addressHex": "0x04",
+          "commandHex": "0x28"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x04",
+          "commandHex": "0x5B"
+        },
+        {
+          "remoteKey": "PLAY",
+          "addressHex": "0x04",
+          "commandHex": "0xB0"
+        },
+        {
+          "remoteKey": "PAUSE",
+          "addressHex": "0x04",
+          "commandHex": "0xBA"
+        },
+        {
+          "remoteKey": "STOP",
+          "addressHex": "0x04",
+          "commandHex": "0xB1"
+        },
+        {
+          "remoteKey": "REWIND",
+          "addressHex": "0x04",
+          "commandHex": "0x8F"
+        },
+        {
+          "remoteKey": "FAST_FORWARD",
+          "addressHex": "0x04",
+          "commandHex": "0x8E"
+        },
+        {
+          "remoteKey": "INFO",
+          "addressHex": "0x04",
+          "commandHex": "0xAA"
+        },
+        {
+          "remoteKey": "RED",
+          "addressHex": "0x04",
+          "commandHex": "0x72"
+        },
+        {
+          "remoteKey": "GREEN",
+          "addressHex": "0x04",
+          "commandHex": "0x71"
+        },
+        {
+          "remoteKey": "YELLOW",
+          "addressHex": "0x04",
+          "commandHex": "0x63"
+        },
+        {
+          "remoteKey": "BLUE",
+          "addressHex": "0x04",
+          "commandHex": "0x61"
+        }
+      ]
+    },
+    {
+      "profileId": "sony_tv_ir_sirc12",
+      "brandId": "sony",
+      "deviceCategory": "TV",
+      "modelNumber": "Sony Bravia Universal TV (SIRC 12-bit)",
+      "transportType": "IR",
+      "protocol": "SONY_SIRC_12",
+      "carrierFrequencyHz": 40000,
+      "source": "Standard Sony SIRC Device 1 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "Bravia KDL",
+        "Bravia KD",
+        "Bravia XR",
+        "WEGA CRT/LCD"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x01",
+          "commandHex": "0x15"
+        },
+        {
+          "remoteKey": "POWER_ON",
+          "addressHex": "0x01",
+          "commandHex": "0x2E"
+        },
+        {
+          "remoteKey": "POWER_OFF",
+          "addressHex": "0x01",
+          "commandHex": "0x2F"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x01",
+          "commandHex": "0x25"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x01",
+          "commandHex": "0x12"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x01",
+          "commandHex": "0x13"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x01",
+          "commandHex": "0x14"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x01",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x01",
+          "commandHex": "0x11"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x01",
+          "commandHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x01",
+          "commandHex": "0x01"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x01",
+          "commandHex": "0x02"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x01",
+          "commandHex": "0x03"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x01",
+          "commandHex": "0x04"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x01",
+          "commandHex": "0x05"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x01",
+          "commandHex": "0x06"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x01",
+          "commandHex": "0x07"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x01",
+          "commandHex": "0x08"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x01",
+          "commandHex": "0x09"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x01",
+          "commandHex": "0x74"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x01",
+          "commandHex": "0x75"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x01",
+          "commandHex": "0x34"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x01",
+          "commandHex": "0x33"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x01",
+          "commandHex": "0x65"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x01",
+          "commandHex": "0x60"
+        },
+        {
+          "remoteKey": "HOME",
+          "addressHex": "0x01",
+          "commandHex": "0x60"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x01",
+          "commandHex": "0x63"
+        },
+        {
+          "remoteKey": "INFO",
+          "addressHex": "0x01",
+          "commandHex": "0x3A"
+        }
+      ]
+    },
+    {
+      "profileId": "toshiba_tv_ir_nec",
+      "brandId": "toshiba",
+      "deviceCategory": "TV",
+      "modelNumber": "Toshiba Universal TV (NEC 0x40)",
+      "transportType": "IR",
+      "protocol": "NEC",
+      "carrierFrequencyHz": 38000,
+      "source": "Standard Toshiba NEC Address 0x40 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "Regza",
+        "L-Series",
+        "U-Series",
+        "C350",
+        "V35"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x40",
+          "commandHex": "0x12"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x40",
+          "commandHex": "0x0F"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x40",
+          "commandHex": "0x1A"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x40",
+          "commandHex": "0x1E"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x40",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x40",
+          "commandHex": "0x1B"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x40",
+          "commandHex": "0x1F"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x40",
+          "commandHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x40",
+          "commandHex": "0x01"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x40",
+          "commandHex": "0x02"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x40",
+          "commandHex": "0x03"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x40",
+          "commandHex": "0x04"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x40",
+          "commandHex": "0x05"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x40",
+          "commandHex": "0x06"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x40",
+          "commandHex": "0x07"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x40",
+          "commandHex": "0x08"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x40",
+          "commandHex": "0x09"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x40",
+          "commandHex": "0x19"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x40",
+          "commandHex": "0x1D"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x40",
+          "commandHex": "0x42"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x40",
+          "commandHex": "0x40"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x40",
+          "commandHex": "0x21"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x40",
+          "commandHex": "0x5B"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x40",
+          "commandHex": "0x43"
+        }
+      ]
+    },
+    {
+      "profileId": "philips_tv_ir_rc6",
+      "brandId": "philips",
+      "deviceCategory": "TV",
+      "modelNumber": "Philips Universal TV (RC6 Mode 0)",
+      "transportType": "IR",
+      "protocol": "RC6",
+      "carrierFrequencyHz": 36000,
+      "source": "Standard Philips RC6 System 0 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "PFL-Series",
+        "PUS-Series",
+        "OLED-Series",
+        "Ambilight"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x00",
+          "commandHex": "0x0C"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x00",
+          "commandHex": "0x38"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x11"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x00",
+          "commandHex": "0x0D"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x20"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x21"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x00",
+          "commandHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x00",
+          "commandHex": "0x01"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x00",
+          "commandHex": "0x02"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x00",
+          "commandHex": "0x03"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x00",
+          "commandHex": "0x04"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x00",
+          "commandHex": "0x05"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x00",
+          "commandHex": "0x06"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x00",
+          "commandHex": "0x07"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x00",
+          "commandHex": "0x08"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x00",
+          "commandHex": "0x09"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x58"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x59"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x00",
+          "commandHex": "0x5A"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x00",
+          "commandHex": "0x5B"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x00",
+          "commandHex": "0x5C"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x00",
+          "commandHex": "0x54"
+        },
+        {
+          "remoteKey": "HOME",
+          "addressHex": "0x00",
+          "commandHex": "0x54"
+        },
+        {
+          "remoteKey": "BACK",
+          "addressHex": "0x00",
+          "commandHex": "0x0A"
+        },
+        {
+          "remoteKey": "INFO",
+          "addressHex": "0x00",
+          "commandHex": "0x0F"
+        }
+      ]
+    },
+    {
+      "profileId": "panasonic_tv_ir_kaseikyo",
+      "brandId": "panasonic",
+      "deviceCategory": "TV",
+      "modelNumber": "Panasonic Viera Universal TV (Kaseikyo)",
+      "transportType": "IR",
+      "protocol": "PANASONIC_KASEIKYO",
+      "carrierFrequencyHz": 37000,
+      "source": "Standard Panasonic Kaseikyo Device 128.0 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "Viera Plasma",
+        "Viera LED/LCD",
+        "JZ/LZ/MZ OLED"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x80",
+          "commandHex": "0x3D",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x80",
+          "commandHex": "0x05",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x80",
+          "commandHex": "0x20",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x80",
+          "commandHex": "0x21",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x80",
+          "commandHex": "0x32",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x80",
+          "commandHex": "0x34",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x80",
+          "commandHex": "0x35",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x80",
+          "commandHex": "0x10",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x80",
+          "commandHex": "0x11",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x80",
+          "commandHex": "0x12",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x80",
+          "commandHex": "0x13",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x80",
+          "commandHex": "0x14",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x80",
+          "commandHex": "0x15",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x80",
+          "commandHex": "0x16",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x80",
+          "commandHex": "0x17",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x80",
+          "commandHex": "0x18",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x80",
+          "commandHex": "0x19",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x80",
+          "commandHex": "0x4A",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x80",
+          "commandHex": "0x4B",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x80",
+          "commandHex": "0x4E",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x80",
+          "commandHex": "0x4F",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x80",
+          "commandHex": "0x49",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x80",
+          "commandHex": "0x4D",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "BACK",
+          "addressHex": "0x80",
+          "commandHex": "0xD4",
+          "subDeviceHex": "0x00"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x80",
+          "commandHex": "0xD3",
+          "subDeviceHex": "0x00"
+        }
+      ]
+    },
+    {
+      "profileId": "jvc_tv_ir_std",
+      "brandId": "jvc",
+      "deviceCategory": "TV",
+      "modelNumber": "JVC Universal TV (JVC Protocol 0x03)",
+      "transportType": "IR",
+      "protocol": "JVC",
+      "carrierFrequencyHz": 38000,
+      "source": "Standard JVC Address 0x03 Specification",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "LT-Series",
+        "AV-Series"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x03",
+          "commandHex": "0x17"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0x03",
+          "commandHex": "0x13"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x03",
+          "commandHex": "0x1E"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x03",
+          "commandHex": "0x1F"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x03",
+          "commandHex": "0x1C"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x03",
+          "commandHex": "0x19"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x03",
+          "commandHex": "0x18"
+        },
+        {
+          "remoteKey": "NUM_0",
+          "addressHex": "0x03",
+          "commandHex": "0x20"
+        },
+        {
+          "remoteKey": "NUM_1",
+          "addressHex": "0x03",
+          "commandHex": "0x21"
+        },
+        {
+          "remoteKey": "NUM_2",
+          "addressHex": "0x03",
+          "commandHex": "0x22"
+        },
+        {
+          "remoteKey": "NUM_3",
+          "addressHex": "0x03",
+          "commandHex": "0x23"
+        },
+        {
+          "remoteKey": "NUM_4",
+          "addressHex": "0x03",
+          "commandHex": "0x24"
+        },
+        {
+          "remoteKey": "NUM_5",
+          "addressHex": "0x03",
+          "commandHex": "0x25"
+        },
+        {
+          "remoteKey": "NUM_6",
+          "addressHex": "0x03",
+          "commandHex": "0x26"
+        },
+        {
+          "remoteKey": "NUM_7",
+          "addressHex": "0x03",
+          "commandHex": "0x27"
+        },
+        {
+          "remoteKey": "NUM_8",
+          "addressHex": "0x03",
+          "commandHex": "0x28"
+        },
+        {
+          "remoteKey": "NUM_9",
+          "addressHex": "0x03",
+          "commandHex": "0x29"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x03",
+          "commandHex": "0x2E"
+        }
+      ]
+    },
+    {
+      "profileId": "hisense_tv_ir_nec",
+      "brandId": "hisense",
+      "deviceCategory": "TV",
+      "modelNumber": "Hisense Universal TV (NEC 0x04FB)",
+      "transportType": "IR",
+      "protocol": "NEC_EXT",
+      "carrierFrequencyHz": 38000,
+      "source": "Standard Hisense NECx 0x04FB Code Set",
+      "verificationLevel": "COMMUNITY_TESTED",
+      "compatibleModels": [
+        "A6-Series",
+        "U6-Series",
+        "U7-Series",
+        "U8-Series",
+        "VIDAA TV"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0xBF00",
+          "commandHex": "0x0D"
+        },
+        {
+          "remoteKey": "INPUT_SOURCE",
+          "addressHex": "0xBF00",
+          "commandHex": "0x12"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0xBF00",
+          "commandHex": "0x44"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0xBF00",
+          "commandHex": "0x43"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0xBF00",
+          "commandHex": "0x0E"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0xBF00",
+          "commandHex": "0x4A"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0xBF00",
+          "commandHex": "0x4B"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0xBF00",
+          "commandHex": "0x16"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0xBF00",
+          "commandHex": "0x17"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0xBF00",
+          "commandHex": "0x19"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0xBF00",
+          "commandHex": "0x18"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0xBF00",
+          "commandHex": "0x15"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0xBF00",
+          "commandHex": "0x14"
+        },
+        {
+          "remoteKey": "HOME",
+          "addressHex": "0xBF00",
+          "commandHex": "0x49"
+        },
+        {
+          "remoteKey": "BACK",
+          "addressHex": "0xBF00",
+          "commandHex": "0x48"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0xBF00",
+          "commandHex": "0x47"
+        }
+      ]
+    },
+    {
+      "profileId": "dreambox_enigma2_wifi",
+      "brandId": "dreambox",
+      "deviceCategory": "SATELLITE_RECEIVER",
+      "modelNumber": "Dreambox / Enigma2 OpenWebif (Wi-Fi)",
+      "transportType": "WIFI",
+      "protocol": "ENIGMA2_OPENWEBIF",
+      "carrierFrequencyHz": null,
+      "source": "Official Enigma2 OpenWebif HTTP API (/web/remotecontrol)",
+      "verificationLevel": "VERIFIED",
+      "compatibleModels": [
+        "DM500HD",
+        "DM800SE",
+        "DM900",
+        "DM920",
+        "Dreambox One/Two",
+        "Vu+ Zero/Uno/Duo/Ultimo"
+      ],
+      "priorityRank": 1,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "networkCommand": "116"
+        },
+        {
+          "remoteKey": "MUTE",
+          "networkCommand": "113"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "networkCommand": "115"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "networkCommand": "114"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "networkCommand": "402"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "networkCommand": "403"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "networkCommand": "103"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "networkCommand": "108"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "networkCommand": "105"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "networkCommand": "106"
+        },
+        {
+          "remoteKey": "OK",
+          "networkCommand": "352"
+        },
+        {
+          "remoteKey": "MENU",
+          "networkCommand": "139"
+        },
+        {
+          "remoteKey": "EXIT",
+          "networkCommand": "174"
+        },
+        {
+          "remoteKey": "EPG",
+          "networkCommand": "365"
+        },
+        {
+          "remoteKey": "INFO",
+          "networkCommand": "358"
+        },
+        {
+          "remoteKey": "AUDIO",
+          "networkCommand": "392"
+        },
+        {
+          "remoteKey": "SUBTITLE",
+          "networkCommand": "370"
+        },
+        {
+          "remoteKey": "TV_RADIO",
+          "networkCommand": "377"
+        },
+        {
+          "remoteKey": "RED",
+          "networkCommand": "398"
+        },
+        {
+          "remoteKey": "GREEN",
+          "networkCommand": "399"
+        },
+        {
+          "remoteKey": "YELLOW",
+          "networkCommand": "400"
+        },
+        {
+          "remoteKey": "BLUE",
+          "networkCommand": "401"
+        }
+      ]
+    },
+    {
+      "profileId": "sunplus_nec_receiver_family_a",
+      "brandId": "starsat",
+      "deviceCategory": "SATELLITE_RECEIVER",
+      "modelNumber": "Sunplus / GX6605S Standard NEC Receiver Family (Fallback Set A)",
+      "transportType": "IR",
+      "protocol": "NEC",
+      "carrierFrequencyHz": 38000,
+      "source": "Sunplus/GX6605S Reference NEC Map (Requires Smart Finder Confirmation)",
+      "verificationLevel": "PROTOCOL_FALLBACK",
+      "compatibleModels": [
+        "Starsat SR-Series",
+        "Geant GN-Series",
+        "Tiger T-Series",
+        "Senator",
+        "Qmax",
+        "Truman",
+        "MediaStar"
+      ],
+      "priorityRank": 10,
+      "updatedAtIso": "2026-12-02T00:00:00Z",
+      "keys": [
+        {
+          "remoteKey": "POWER",
+          "addressHex": "0x00",
+          "commandHex": "0x0A"
+        },
+        {
+          "remoteKey": "MUTE",
+          "addressHex": "0x00",
+          "commandHex": "0x0C"
+        },
+        {
+          "remoteKey": "VOL_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x1E"
+        },
+        {
+          "remoteKey": "VOL_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x1F"
+        },
+        {
+          "remoteKey": "CH_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x1B"
+        },
+        {
+          "remoteKey": "CH_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x1A"
+        },
+        {
+          "remoteKey": "DPAD_UP",
+          "addressHex": "0x00",
+          "commandHex": "0x16"
+        },
+        {
+          "remoteKey": "DPAD_DOWN",
+          "addressHex": "0x00",
+          "commandHex": "0x17"
+        },
+        {
+          "remoteKey": "DPAD_LEFT",
+          "addressHex": "0x00",
+          "commandHex": "0x19"
+        },
+        {
+          "remoteKey": "DPAD_RIGHT",
+          "addressHex": "0x00",
+          "commandHex": "0x18"
+        },
+        {
+          "remoteKey": "OK",
+          "addressHex": "0x00",
+          "commandHex": "0x15"
+        },
+        {
+          "remoteKey": "MENU",
+          "addressHex": "0x00",
+          "commandHex": "0x10"
+        },
+        {
+          "remoteKey": "EXIT",
+          "addressHex": "0x00",
+          "commandHex": "0x11"
+        },
+        {
+          "remoteKey": "SAT",
+          "addressHex": "0x00",
+          "commandHex": "0x44"
+        },
+        {
+          "remoteKey": "EPG",
+          "addressHex": "0x00",
+          "commandHex": "0x45"
+        },
+        {
+          "remoteKey": "INFO",
+          "addressHex": "0x00",
+          "commandHex": "0x46"
+        },
+        {
+          "remoteKey": "FAV",
+          "addressHex": "0x00",
+          "commandHex": "0x47"
+        },
+        {
+          "remoteKey": "RECALL",
+          "addressHex": "0x00",
+          "commandHex": "0x48"
+        },
+        {
+          "remoteKey": "AUDIO",
+          "addressHex": "0x00",
+          "commandHex": "0x49"
+        },
+        {
+          "remoteKey": "SUBTITLE",
+          "addressHex": "0x00",
+          "commandHex": "0x4A"
+        },
+        {
+          "remoteKey": "TV_RADIO",
+          "addressHex": "0x00",
+          "commandHex": "0x4B"
+        },
+        {
+          "remoteKey": "RED",
+          "addressHex": "0x00",
+          "commandHex": "0x50"
+        },
+        {
+          "remoteKey": "GREEN",
+          "addressHex": "0x00",
+          "commandHex": "0x51"
+        },
+        {
+          "remoteKey": "YELLOW",
+          "addressHex": "0x00",
+          "commandHex": "0x52"
+        },
+        {
+          "remoteKey": "BLUE",
+          "addressHex": "0x00",
+          "commandHex": "0x53"
+        }
+      ]
+    }
+  ]
+}
