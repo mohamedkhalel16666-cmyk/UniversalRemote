@@ -225,7 +225,7 @@ object IrSignalEncoder {
      * Decodes standard Pronto Hex (format 0000) into Carrier Frequency + Microseconds array.
      */
     fun decodeProntoHex(prontoHex: String): IrSignal {
-        val tokens = prontoHex.trim().split(Regex("\s+")).map { it.toInt(16) }
+val tokens = prontoHex.trim().split(Regex("\\s+")).map { it.toInt(16) }
         require(tokens.size >= 6 && tokens[0] == 0x0000) {
             "Invalid Pronto Hex string: must start with 0000 and contain burst pairs"
         }
