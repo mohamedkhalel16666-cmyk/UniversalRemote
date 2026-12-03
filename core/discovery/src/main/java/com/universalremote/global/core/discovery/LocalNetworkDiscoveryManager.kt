@@ -17,11 +17,6 @@ import java.net.DatagramSocket
 import java.net.InetAddress
 import java.net.SocketTimeoutException
 
-/**
- * Discovers Smart TVs and Enigma2 receivers on the local Wi-Fi network using:
- * 1. Android NSD (mDNS) for Android TV / Google TV / Samsung services.
- * 2. UDP Multicast SSDP (UPnP M-SEARCH) for Roku, LG webOS, Samsung Tizen, Sony Bravia.
- */
 class LocalNetworkDiscoveryManager(private val context: Context) {
 
     fun discoverSmartDevices(ssdpTimeoutMs: Int = 3500): Flow<DiscoveredDevice> {
@@ -93,25 +88,14 @@ class LocalNetworkDiscoveryManager(private val context: Context) {
         }
 
         val seenIps = HashSet<String>()
-val mSearchQuery = buildString {
-         append("M-SEARCH * HTTP/1.1\r\n")
-         append("HOST: 239.255.255.250:1900\r\n")
-         append("MAN: \"ssdp:discover\"\r\n")
-         append("MX: 2\r\n")
-         append("ST: ssdp:all\r\n\r\n")
-     }.toByteArray(Charsets.UTF_8)
-        append("M-SEARCH * HTTP/1.1
-")
-            append("HOST: 239.255.255.250:1900
-")
-            append("MAN: "ssdp:discover"
-")
-            append("MX: 2
-")
-            append("ST: ssdp:all
-
-")
-        }.toByteArray(Charsets.UTF_8)
+        val crlf = "\r\n"
+        val mSearchQuery = listOf(
+            "M-SEARCH * HTTP/1.1",
+            "HOST: 239.255.255.250:1900",
+            "MAN: \"ssdp:discover\"",
+            "MX: 2",
+            "ST: ssdp:all"
+        ).joinToString(separator = crlf, postfix = crlf + crlf).toByteArray(Charsets.UTF_8)
 
         var socket: DatagramSocket? = null
         try {
